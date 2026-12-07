@@ -1,0 +1,30 @@
+TITLE: Capital of Australia
+Australia's capital city is Canberra.
+
+---
+TITLE: Earth's Orbit
+Earth completes one orbit around the Sun in approximately 365.25 days.
+
+---
+TITLE: Freezing Point of Water
+Pure water freezes at 0 degrees Celsius at standard atmospheric pressure.
+
+---
+TITLE: Python
+Python is a high-level general-purpose programming language widely used for data analysis, machine learning, automation, and software development.
+
+---
+TITLE: Pacific Ocean
+The Pacific Ocean is the largest ocean on Earth by surface area.
+
+---
+TITLE: Retrieval-Augmented Generation
+Retrieval-Augmented Generation retrieves relevant external information and supplies it as context to a language model before generating an answer.
+
+---
+TITLE: Self-Consistency
+Self-Consistency samples multiple reasoning paths or answers and uses agreement among the samples to select a consistent result.
+
+---
+TITLE: Chain-of-Verification
+Chain-of-Verification is a technique in which a model drafts an answer, creates verification questions, checks the claims, and then produces a revised answer.
